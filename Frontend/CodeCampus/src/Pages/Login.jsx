@@ -29,9 +29,11 @@ function Login({ onLoginSuccess }) {
         // Simulate API call to your ASP.NET backend
         setTimeout(() => {
             if (isLoginMode) {
+                // Determine role based on email for demo purposes only a placeholder logic
+                const role = email.includes('mod') ? 'Moderator' : 'Contestant';
                 // --- SIGN IN LOGIC ---
                 if (email && password) {
-                    onLoginSuccess(); 
+                    onLoginSuccess(role); 
                 } else {
                     setError('Please enter both email and password.');
                     setIsLoading(false);
@@ -45,7 +47,7 @@ function Login({ onLoginSuccess }) {
                 }
                 if (name && email && password) {
                     // In a real app, this creates the user in the DB, then logs them in
-                    onLoginSuccess(); 
+                    onLoginSuccess('Contestant'); // Default to contestant for new sign-ups; 
                 } else {
                     setError('Please fill out all fields.');
                     setIsLoading(false);
