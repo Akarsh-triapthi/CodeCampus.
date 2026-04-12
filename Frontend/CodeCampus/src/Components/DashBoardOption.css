@@ -1,0 +1,43 @@
+/* Styling for the individual button only */
+.DashBoardOption {
+    flex-shrink: 0; 
+    width: 320px;
+    height: 200px;
+    background: linear-gradient(145deg, #1e202a, #14151d);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    color: #fff;
+    font-size: 1.4rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Individual Color Glows */
+.DashBoardOption:first-child {
+    box-shadow: 0 0 15px rgba(6, 182, 212, 0.1);
+}
+
+.DashBoardOption:first-child:hover {
+    border-color: #06b6d4;
+    box-shadow: 0 0 30px rgba(6, 182, 212, 0.4);
+    color: #06b6d4;
+    transform: translateY(-10px);
+}
+
+.DashBoardOption:last-child {
+    box-shadow: 0 0 15px rgba(168, 85, 247, 0.1);
+}
+
+.DashBoardOption:last-child:hover {
+    border-color: #a855f7;
+    box-shadow: 0 0 30px rgba(168, 85, 247, 0.4);
+    color: #a855f7;
+    transform: translateY(-10px);
+}

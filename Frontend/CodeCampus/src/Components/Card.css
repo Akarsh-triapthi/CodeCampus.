@@ -1,25 +1,38 @@
 .campus-card {
-    background-color: #1e1e1e;
-    border: 1px solid #333;
-    border-radius: 8px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
-    margin: 15px;
+    width: 100%;
+    max-width: 420px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
     overflow: hidden;
-    color: white;
+    position: relative;
+}
+
+/* Subtle accent line at the top */
+.campus-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--accent);
 }
 
 .card-header {
-    background-color: #252526;
-    padding: 15px 20px;
-    border-bottom: 1px solid #333;
+    padding: 32px 32px 10px;
+    border-bottom: 1px solid var(--border);
 }
 
 .card-header h3 {
     margin: 0;
-    font-size: 1.2rem;
-    color: #4af626; /* Hacker Green */
+    font-size: 2rem;
+    color: #22c55e; /* Matching your green "Welcome Back" */
+    font-family: var(--heading);
+    letter-spacing: -1px;
 }
 
 .card-body {
-    padding: 20px;
+    padding: 24px 32px 32px;
 }
